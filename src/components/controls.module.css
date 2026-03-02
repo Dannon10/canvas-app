@@ -1,0 +1,139 @@
+.panel {
+    width: 232px;
+    border-right: 1px solid var(--border);
+    padding: 0 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    background: var(--surface);
+}
+
+.panelHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface-elevated);
+}
+
+.panelHeaderDot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--neon);
+    box-shadow: 0 0 6px var(--neon-glow);
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.panelHeaderText {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--text-secondary);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 0 20px;
+}
+
+.fieldLabel {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+}
+
+.selectWrapper {
+    position: relative;
+}
+
+.select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    background: var(--surface-elevated);
+    font-size: 11px;
+    font-family: var(--font);
+    color: var(--text-primary);
+    appearance: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.selectCaret {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: var(--neon);
+    font-size: 9px;
+}
+
+.swatch {
+    height: 4px;
+    border-radius: 2px;
+    margin-top: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.gridCell {
+    height: 26px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.12s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gridCellDot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+}
+
+.addBtn {
+    margin: 4px 20px 0;
+    background: transparent;
+    color: var(--neon);
+    border: none;
+    box-shadow: inset 0 0 0 1.5px var(--neon);
+    border-radius: 3px;
+    padding: 13px 0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-family: var(--font);
+    cursor: pointer;
+    transition: all 0.15s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.addBtn:hover {
+    background: var(--neon);
+    color: var(--bg);
+    box-shadow: 0 0 18px var(--neon-glow);
+}
+
+.addBtnPlus {
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 300;
+}
