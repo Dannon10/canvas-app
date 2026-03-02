@@ -1,5 +1,5 @@
 import type { ShapeLayer } from '../types/shape'
-import styles from './LayerPanel.module.css'
+import styles from './layerPanel.module.css'
 
 interface LayerPanelProps {
     layers: ShapeLayer[]

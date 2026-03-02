@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { CANVAS_H, CANVAS_W } from '../constants'
 import type { ShapeLayer } from '../types/shape'
 import { redrawCanvas } from '../utils/canvas'
-import styles from './Canvas.module.css'
+import styles from './canvas.module.css'
 
 interface CanvasProps {
     layers: ShapeLayer[]
