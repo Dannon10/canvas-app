@@ -10,7 +10,7 @@ import {
     SIZE_OPTIONS,
 } from '../constants'
 import type { AlignCode, ControlState, PositionOption, ShapeType, SizePreset } from '../types/shape'
-import styles from './Controls.module.css'
+import styles from './controls.module.css'
 
 interface ControlsProps {
     onAdd: (state: ControlState) => void
